@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ecommerce Products Cards</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+            <header class="app-header">
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search products..." />
+    </div>
+
+    <button id="headerAddBtn">+ Add Product</button>
+            </header>
+
+    <div id="product-cards-container">
+        <!-- Product cards will be dynamically added here -->      
+    </div>
+    
+    
+    <center>
+           <div class="modal-overlay" id="overlay">
+             <div id="modal" style="display: none;"  >
+                <input type="text" placeholder="Product Name" id="newProductName"><br>
+                <input type="text" placeholder="Product Price" id="newProductPrice"><br>
+                <input type="text" placeholder="Product-Image-URL" id="newProductImage"><br>
+                <button id="addproduct">Add Product</buttton>
+                    <button id="closemodal">Close</button>
+                </div>
+            </div>
+    </center>
+
+
+    <script src="app.js"></script>
+</body>
+</html>
